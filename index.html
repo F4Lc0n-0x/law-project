@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Law Office Automation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN SECTION -->
+
+    <section id="login-section" class="login-container">
+
+        <div class="login-box">
+
+            <h1>Law Office</h1>
+            <p>Management System</p>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Username"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+            >
+
+            <button id="login-btn">Login</button>
+
+            <p id="login-error"></p>
+
+            <small>Demo: admin / admin123</small>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN APPLICATION -->
+
+    <div id="app-section" class="hidden">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>Law Office</h2>
+
+            <nav>
+
+                <button class="nav-btn active"
+                    data-section="dashboard">
+                    Dashboard
+                </button>
+
+                <button class="nav-btn"
+                    data-section="clients">
+                    Clients
+                </button>
+
+                <button class="nav-btn"
+                    data-section="cases">
+                    Cases
+                </button>
+
+                <button class="nav-btn"
+                    data-section="appointments">
+                    Appointments
+                </button>
+
+                <button class="nav-btn"
+                    data-section="documents">
+                    Documents
+                </button>
+
+                <button class="nav-btn"
+                    data-section="reports">
+                    Reports
+                </button>
+
+            </nav>
+
+            <button id="logout-btn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <h2>Law Office Management</h2>
+
+                <span>Administrator</span>
+
+            </header>
+
+
+            <!-- DASHBOARD -->
+
+            <section id="dashboard" class="page">
+
+                <h2>Dashboard</h2>
+
+                <p>Welcome to your Law Office System.</p>
+
+                <div class="dashboard-cards">
+
+                    <div class="card">
+                        <h3>Total Clients</h3>
+                        <p id="total-clients">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Total Cases</h3>
+                        <p id="total-cases">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Appointments</h3>
+                        <p id="total-appointments">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Documents</h3>
+                        <p id="total-documents">0</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CLIENTS -->
+
+            <section id="clients" class="page hidden">
+
+                <h2>Clients</h2>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Phone</th>
+                                <th>Email</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="clients-table"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- CASES -->
+
+            <section id="cases" class="page hidden">
+
+                <h2>Cases</h2>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Case Title</th>
+                                <th>Client</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="cases-table"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- APPOINTMENTS -->
+
+            <section id="appointments" class="page hidden">
+
+                <h2>Appointments</h2>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="appointments-table"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- DOCUMENTS -->
+
+            <section id="documents" class="page hidden">
+
+                <h2>Documents</h2>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Document Name</th>
+                                <th>Type</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="documents-table"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- REPORTS -->
+
+            <section id="reports" class="page hidden">
+
+                <h2>Reports</h2>
+
+                <p>Law Office Reports</p>
+
+                <div class="report-box">
+
+                    <h3>System Summary</h3>
+
+                    <p>Clients: <span id="report-clients">0</span></p>
+
+                    <p>Cases: <span id="report-cases">0</span></p>
+
+                    <p>Appointments: <span id="report-appointments">0</span></p>
+
+                    <p>Documents: <span id="report-documents">0</span></p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
